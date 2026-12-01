@@ -299,9 +299,15 @@
                             <h3 class="text-lg font-bold text-primary mb-3 group-hover:text-accent transition-colors">Biomimetic Aerodynamic Research</h3>
                             <p class="text-muted text-sm leading-relaxed">Conducted research for aircraft fuel efficiency improvement, paper posted in JEI pre-print, Peer-Review completed and under Revision for JEI Journal, named Top 12/330 at Sci Fair, securing awards and $6K scholarship</p>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-accent">
-                            <span>Jump to Study</span>
-                            <span class="group-hover:translate-y-0.5 transition-transform" aria-hidden="true">&darr;</span>
+                        <div class="mt-5 pt-4 border-t border-border/60 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
+                            <button type="button" onclick="event.stopPropagation(); document.getElementById('bio-build-video').scrollIntoView({ behavior: 'smooth' });" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                <span>Watch Build Video &darr;</span>
+                            </button>
+                            <span class="inline-flex items-center gap-1 text-accent">
+                                <span>Jump to Study</span>
+                                <span class="group-hover:translate-y-0.5 transition-transform" aria-hidden="true">&darr;</span>
+                            </span>
                         </div>
                     </div>
 
@@ -326,11 +332,15 @@
                             <p class="text-xs font-bold tracking-widest uppercase text-accent mb-2">Independent Research</p>
                             <h3 class="text-3xl md:text-4xl font-bold tracking-tight">Analyzing the efficiency of aircraft using biomimetic wings</h3>
                         </div>
-                        <div class="flex-shrink-0">
+                        <div class="flex flex-wrap items-center gap-2 flex-shrink-0">
                             <a href="https://doi.org/10.69831/157f400f46" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-accent/10 border border-accent/20 text-accent hover:bg-accent/15 text-xs sm:text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
                                 <span>Read JEI Pre-Print Paper (DOI)</span>
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                             </a>
+                            <button type="button" onclick="document.getElementById('bio-build-video').scrollIntoView({ behavior: 'smooth' })" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 text-xs sm:text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                <span>Watch Build Video &darr;</span>
+                            </button>
                         </div>
                     </div>
 
@@ -339,6 +349,7 @@
                         <span class="text-[11px] font-bold uppercase tracking-wider text-muted mr-1">Jump to:</span>
                         <button type="button" onclick="document.getElementById('bio-snapshot').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">Snapshot</button>
                         <button type="button" onclick="document.getElementById('bio-methodology').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">Methodology</button>
+                        <button type="button" onclick="document.getElementById('bio-build-video').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">Build Video</button>
                         <button type="button" onclick="document.getElementById('bio-results').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">CFD &amp; Flight Results</button>
                         <button type="button" onclick="document.getElementById('bio-summary').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">Summary &amp; Limitations</button>
                         <button type="button" onclick="document.getElementById('bio-references').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">References</button>
@@ -532,6 +543,34 @@
                                 </figure>
                             </div>
                         </div>
+                    </div>
+
+                    <!-- Hardware Build & Prototyping Video Section -->
+                    <div id="bio-build-video" class="mt-8 pt-8 border-t border-border scroll-mt-28">
+                        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                            <strong class="text-primary text-lg">Hardware Build &amp; Prototyping Video</strong>
+                            <a href="https://youtu.be/OwCSz_kc3gg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                <span>Watch on YouTube &#8599;</span>
+                            </a>
+                        </div>
+                        <p class="text-muted text-base leading-relaxed mb-5">
+                            Step-by-step look at the physical fabrication process—from 3D-printed biomimetic airfoils and the custom 280-pipe honeycomb wind tunnel to assembling the 40.5-inch UAV airframe for empirical testing.
+                        </p>
+                        <figure class="rounded-2xl overflow-hidden border border-border shadow-sm bg-black flex flex-col">
+                            <div class="aspect-video w-full">
+                                <iframe
+                                    class="w-full h-full"
+                                    src="https://www.youtube.com/embed/OwCSz_kc3gg"
+                                    title="Fig 2.3: Biomimetic Wing Research Hardware Build & Prototyping Video"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                            <figcaption class="text-xs text-muted px-4 py-2.5 bg-bg border-t border-border">Fig 2.3: Fabrication and assembly walkthrough of the biomimetic wings, DIY wind tunnel, and 40.5-inch UAV prototype.</figcaption>
+                        </figure>
                     </div>
 
                     <!-- Result: 10-Inch Half Wing Simulation Section -->
