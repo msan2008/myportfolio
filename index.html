@@ -1865,9 +1865,9 @@
                 <p class="text-base md:text-lg text-muted max-w-4xl mb-8">Projects enriching my passion for aerospace and engineering</p>
 
                 <!-- Highlight Cards -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <!-- Card 1: Independent Capstone project (2.11: Live GitHub Link + Jump Cue) -->
-                    <div role="button" tabindex="0" onclick="document.getElementById('independent-capstone').scrollIntoView({ behavior: 'smooth' });" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('independent-capstone').scrollIntoView({ behavior: 'smooth' });}" class="bg-card rounded-3xl p-6 md:p-8 border border-border shadow-framer hover:shadow-framer-hover transition-all duration-300 flex flex-col justify-between cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                    <div role="button" tabindex="0" onclick="document.getElementById('independent-capstone').scrollIntoView({ behavior: 'smooth' });" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('independent-capstone').scrollIntoView({ behavior: 'smooth' });}" class="bg-card rounded-3xl p-6 md:p-7 border border-border shadow-framer hover:shadow-framer-hover transition-all duration-300 flex flex-col justify-between cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
                         <div>
                             <h3 class="text-lg font-bold text-primary mb-3 group-hover:text-accent transition-colors">Independent Capstone Project</h3>
                             <p class="text-muted text-sm leading-relaxed">Developed a browser-based open-source predictive aerodynamics software toolkit for screening aircraft wing efficiency, replacing costly hardware and simulation software; hosted workshops and published YouTube video; refined via 60+ user feedbacks</p>
@@ -1887,8 +1887,27 @@
                         </div>
                     </div>
 
-                    <!-- Card 2: Destination Imagination -->
-                    <div role="button" tabindex="0" onclick="document.getElementById('destination-imagination').scrollIntoView({ behavior: 'smooth' });" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('destination-imagination').scrollIntoView({ behavior: 'smooth' });}" class="bg-card rounded-3xl p-6 md:p-8 border border-border shadow-framer hover:shadow-framer-hover transition-all duration-300 flex flex-col justify-between cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                    <!-- Card 2: All-Weather Rugged Drone (EDD Capstone) -->
+                    <div role="button" tabindex="0" onclick="document.getElementById('all-weather-drone').scrollIntoView({ behavior: 'smooth' });" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('all-weather-drone').scrollIntoView({ behavior: 'smooth' });}" class="bg-card rounded-3xl p-6 md:p-7 border border-border shadow-framer hover:shadow-framer-hover transition-all duration-300 flex flex-col justify-between cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                        <div>
+                            <h3 class="text-lg font-bold text-primary mb-3 group-hover:text-accent transition-colors">All-Weather Rugged Drone</h3>
+                            <p class="text-muted text-sm leading-relaxed">12th-grade Engineering Design &amp; Development Capstone (3-student team); planning a low-cost (~$1,470), IP65-sealed 10&Prime; ducted quadcopter built to fly ~30 min in rain, 12 m/s wind, and &minus;18&deg;C cold with layered ice protection and tool-free payload mounts</p>
+                        </div>
+                        <div class="mt-6 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center px-3 py-1 bg-blue-50 border border-blue-200 text-accent text-xs font-semibold rounded-full">
+                                    EDD Senior Capstone
+                                </span>
+                                <span class="inline-flex items-center px-3 py-1 bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold rounded-full">
+                                    Research &amp; Design Planning
+                                </span>
+                            </div>
+                            <span class="text-xs font-semibold text-accent group-hover:translate-y-0.5 transition-transform" aria-hidden="true">Details &darr;</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Destination Imagination -->
+                    <div role="button" tabindex="0" onclick="document.getElementById('destination-imagination').scrollIntoView({ behavior: 'smooth' });" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('destination-imagination').scrollIntoView({ behavior: 'smooth' });}" class="bg-card rounded-3xl p-6 md:p-7 border border-border shadow-framer hover:shadow-framer-hover transition-all duration-300 flex flex-col justify-between cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
                         <div>
                             <h3 class="text-lg font-bold text-primary mb-3 group-hover:text-accent transition-colors">Destination Imagination</h3>
                             <p class="text-muted text-sm leading-relaxed">Co-led technical engineering and mechatronics design across multiple international STEAM challenges, building electromagnetic cranes, pneumatic structures, and precision launchers</p>
@@ -2328,6 +2347,474 @@
                                 <p class="text-muted text-sm leading-relaxed">
                                     Developing an Advanced Mode that enables users to specify custom wing dimensions rather than relying solely on preset sizes, giving students greater flexibility to evaluate their own bespoke airframe geometries.
                                 </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- All-Weather Rugged Drone (EDD Capstone) Section -->
+            <div id="all-weather-drone" class="bg-card rounded-[2rem] border border-border overflow-hidden shadow-framer mt-12 scroll-mt-28">
+                <div class="p-8 md:p-12">
+                    <div class="mb-5">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <p class="text-xs font-bold tracking-widest uppercase text-accent">Engineering Design &amp; Development Capstone (12th Grade)</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center px-3.5 py-1 bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold rounded-full">
+                                    Status: Research &amp; Design Planning
+                                </span>
+                                <span class="inline-flex items-center px-3.5 py-1 bg-black/5 border border-border text-primary text-xs font-semibold rounded-full">
+                                    Team: 3 Student Engineers
+                                </span>
+                            </div>
+                        </div>
+                        <h3 class="text-3xl md:text-4xl font-bold tracking-tight w-full">All-Weather Rugged Drone: Low-Cost Sealed 10&Prime; Ducted Quadcopter</h3>
+                    </div>
+
+                    <!-- Top Quick-Jump Bar -->
+                    <div class="flex flex-wrap items-center gap-2 mb-8 pb-6 border-b border-border">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-muted mr-1">Jump to:</span>
+                        <button type="button" onclick="document.getElementById('awd-brief').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">Design Brief &amp; Targets</button>
+                        <button type="button" onclick="document.getElementById('awd-architecture').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">B2 Architecture &amp; Schematics</button>
+                        <button type="button" onclick="document.getElementById('awd-systems').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">Ice, Thermal &amp; ArduPilot Lua</button>
+                        <button type="button" onclick="document.getElementById('awd-validation').scrollIntoView({ behavior: 'smooth' })" class="px-3 py-1 rounded-full bg-bg hover:bg-black/5 border border-border text-xs font-medium text-primary transition-colors">13-Test Plan &amp; Timeline</button>
+                    </div>
+
+                    <!-- Executive Target Metrics Strip -->
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                        <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm flex flex-col justify-between">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-muted mb-1">Endurance Target</span>
+                            <div class="text-2xl md:text-3xl font-extrabold text-primary tracking-tight my-1">~30 min</div>
+                            <span class="text-xs text-muted font-medium">6S3P 21700 Li-ion (290 Wh)</span>
+                        </div>
+                        <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm flex flex-col justify-between">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-muted mb-1">Weather Envelope</span>
+                            <div class="text-2xl md:text-3xl font-extrabold text-accent tracking-tight my-1">IP65 &bull; 12 m/s</div>
+                            <span class="text-xs text-muted font-medium">Rain, 27 mph wind &amp; &minus;18&deg;C</span>
+                        </div>
+                        <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm flex flex-col justify-between">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-muted mb-1">Payload Interface</span>
+                            <div class="text-2xl md:text-3xl font-extrabold text-emerald-600 tracking-tight my-1">&lt;30 sec</div>
+                            <span class="text-xs text-muted font-medium">Tool-free dovetail + IP67 M12</span>
+                        </div>
+                        <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm flex flex-col justify-between">
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-muted mb-1">Target Build Cost</span>
+                            <div class="text-2xl md:text-3xl font-extrabold text-primary tracking-tight my-1">~$1,470</div>
+                            <span class="text-xs text-muted font-medium">vs. $15,890 enterprise benchmark</span>
+                        </div>
+                    </div>
+
+                    <!-- Section 1: Problem, Design Statement & Trade Study Selection -->
+                    <div id="awd-brief" class="space-y-4 scroll-mt-28">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                            <div class="p-6 bg-bg rounded-2xl border border-border">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-accent block mb-1.5">01 &bull; The Problem</span>
+                                <strong class="text-primary block mb-2.5 text-lg">Weather Grounds Affordable Drones 76% of the Time</strong>
+                                <p class="text-muted leading-relaxed text-sm md:text-base">
+                                    Volunteer search-and-rescue teams, utility inspectors, and cold-climate researchers need drones that fly in bad weather, yet standard drones are grounded by any rain, winds above ~10 m/s, or sub-zero temperatures (flyable only <strong>5.7 h/day or 23.6%</strong> globally; Gao et al., 2021). Enterprise weather-resistant systems like the DJI Matrice 4D + Dock 3 cost <strong>$15,890+</strong>, pricing small teams out.
+                                </p>
+                            </div>
+
+                            <div class="p-6 bg-bg rounded-2xl border border-border">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-accent block mb-1.5">02 &bull; Design Statement</span>
+                                <strong class="text-primary block mb-2.5 text-lg">Accessible All-Weather &amp; Modular Quadcopter</strong>
+                                <p class="text-muted leading-relaxed text-sm md:text-base mb-2.5">
+                                    Co-developing with two senior classmates in our <strong>Engineering Design and Development (EDD) Capstone</strong>: a low-cost, IP65-sealed, ducted 10-inch quadcopter (<strong>2,870 g</strong> dry / <strong>3,120 g</strong> MTOW, <strong>3:1 thrust margin</strong>) that flies ~30 minutes in rain, 12 m/s wind, and &minus;18&deg;C cold with layered ice protection, breakaway crash arms, and a tool-free payload mount.
+                                </p>
+                                <p class="text-muted leading-relaxed text-sm md:text-base italic">
+                                    The design is not yet final. It could evolve during the design and execution phase.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Concept Screening & Weighted Decision Matrix -->
+                        <div class="bg-bg rounded-2xl p-6 border border-border shadow-sm">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <div>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-primary/70 block mb-0.5">03 &bull; Trade Study &amp; Concept Selection</span>
+                                    <strong class="text-primary text-base md:text-lg">Pugh Screening &amp; Weighted Decision Matrix (Selected: Concept B2 at 3.80 / 5.00)</strong>
+                                </div>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700">B2 Selected &bull; Thrust-Stand Gated</span>
+                            </div>
+                            <p class="text-muted text-sm leading-relaxed mb-4">
+                                After Pugh screening 7 airframe architectures against a quadcopter datum (eliminating fixed-wing for inability to hover/drop, tricopter/helicopter for exposed tilt/swashplate icing, and VTOL/hexacopter for 1-year scope and budget limits), we scored four quadcopter variants across 10 weighted criteria:
+                            </p>
+                            <div class="overflow-x-auto rounded-xl border border-border bg-white">
+                                <table class="w-full text-left text-xs sm:text-sm text-muted">
+                                    <thead class="bg-bg text-primary border-b border-border">
+                                        <tr>
+                                            <th class="px-4 py-3 font-bold">Candidate Concept</th>
+                                            <th class="px-4 py-3 font-bold">Architecture</th>
+                                            <th class="px-4 py-3 font-bold">Key Trade-Offs</th>
+                                            <th class="px-4 py-3 font-bold">Weighted Score</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-border">
+                                        <tr>
+                                            <td class="px-4 py-3 font-semibold text-primary">A. Modified Frame</td>
+                                            <td class="px-4 py-3">Off-the-shelf 7&ndash;10&Prime; frame + add-on seals</td>
+                                            <td class="px-4 py-3">Lowest cost (5/5), but leaks at seams and cable exits</td>
+                                            <td class="px-4 py-3 font-semibold">2.65 / 5.00</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-4 py-3 font-semibold text-primary">B1. Sealed Pod, Open Props</td>
+                                            <td class="px-4 py-3">Custom gasketed pod + unducted 10&Prime; props</td>
+                                            <td class="px-4 py-3">Lighter and cannot jam with ice, but lacks prop guards &amp; heated duct walls</td>
+                                            <td class="px-4 py-3 font-semibold">3.60 / 5.00</td>
+                                        </tr>
+                                        <tr class="bg-blue-50/50">
+                                            <td class="px-4 py-3 font-bold text-accent">B2. Sealed Pod + Optimized Ducts</td>
+                                            <td class="px-4 py-3 font-medium text-primary">Custom IP65 pod + heated 10&Prime; ducts (1&ndash;2% tip gap)</td>
+                                            <td class="px-4 py-3 text-primary">Highest crash survivability (5/5), static thrust &amp; stationary duct heating</td>
+                                            <td class="px-4 py-3 font-extrabold text-accent">3.80 / 5.00 (Selected)</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="px-4 py-3 font-semibold text-primary">C. Coaxial X8</td>
+                                            <td class="px-4 py-3">Sealed pod + 8 stacked coaxial motors</td>
+                                            <td class="px-4 py-3">Best wind thrust (5/5) &amp; motor redundancy, but heavy, costly &amp; upper ice sheds onto lower props</td>
+                                            <td class="px-4 py-3 font-semibold">3.20 / 5.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: B2 System Architecture & Schematics -->
+                    <div id="awd-architecture" class="mt-8 pt-8 border-t border-border scroll-mt-28">
+                        <strong class="text-primary block mb-4 text-lg">B2 System Architecture &amp; Mechanical Subsystems</strong>
+
+                        <!-- Two Vector Engineering Schematics (Recreated from Design Brief Pages 4 & 12) -->
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+                            <!-- Schematic 1: B2 Side Cross-Section -->
+                            <div class="bg-bg rounded-2xl border border-border p-5 shadow-sm flex flex-col justify-between">
+                                <div>
+                                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                        <h4 class="font-bold text-primary text-sm">B2 Concept Side Cross-Section</h4>
+                                        <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-white border border-border text-muted">IP65 Sealed Pod + Heated Ducts</span>
+                                    </div>
+                                    <div class="bg-white rounded-xl border border-border p-3 mb-3 overflow-x-auto">
+                                        <div class="min-w-[440px]">
+                                            <svg viewBox="0 0 540 245" class="w-full h-auto overflow-visible" role="img" aria-label="Side cross-section diagram of the B2 All-Weather Drone showing central IP65 sealed pod, battery heater pad, ESC heat-sink plate, quick-lock module mount, breakaway arms, and heated 10-inch propeller ducts">
+                                                <!-- Left Duct -->
+                                                <rect x="28" y="68" width="12" height="72" rx="5" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+                                                <rect x="28" y="64" width="12" height="8" rx="4" fill="#F59E0B"/>
+                                                <rect x="138" y="68" width="12" height="72" rx="5" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+                                                <rect x="138" y="64" width="12" height="8" rx="4" fill="#F59E0B"/>
+                                                <!-- Left Prop & Motor -->
+                                                <line x1="42" y1="88" x2="136" y2="88" stroke="#111111" stroke-width="2.5"/>
+                                                <rect x="81" y="92" width="16" height="24" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+                                                <!-- Left Breakaway Arm -->
+                                                <line x1="97" y1="112" x2="188" y2="112" stroke="#64748B" stroke-width="3"/>
+                                                <circle cx="182" cy="112" r="4.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+
+                                                <!-- Right Duct -->
+                                                <rect x="390" y="68" width="12" height="72" rx="5" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+                                                <rect x="390" y="64" width="12" height="8" rx="4" fill="#F59E0B"/>
+                                                <rect x="500" y="68" width="12" height="72" rx="5" fill="#E2E8F0" stroke="#475569" stroke-width="1.5"/>
+                                                <rect x="500" y="64" width="12" height="8" rx="4" fill="#F59E0B"/>
+                                                <!-- Right Prop & Motor -->
+                                                <line x1="404" y1="88" x2="498" y2="88" stroke="#111111" stroke-width="2.5"/>
+                                                <rect x="443" y="92" width="16" height="24" rx="3" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"/>
+                                                <!-- Right Breakaway Arm -->
+                                                <line x1="352" y1="112" x2="443" y2="112" stroke="#64748B" stroke-width="3"/>
+                                                <circle cx="358" cy="112" r="4.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+
+                                                <!-- Central Sealed Pod -->
+                                                <rect x="188" y="68" width="164" height="92" rx="22" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+                                                <!-- Breather Vent -->
+                                                <rect x="226" y="61" width="14" height="7" rx="2" fill="#334155"/>
+                                                <!-- Battery + Heater Pad -->
+                                                <rect x="202" y="84" width="66" height="56" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+                                                <text x="235" y="109" text-anchor="middle" class="text-[9.5px] fill-[#111111] font-bold font-sans">6S3P Battery</text>
+                                                <text x="235" y="121" text-anchor="middle" class="text-[8.5px] fill-[#595959] font-sans">+ sleeve</text>
+                                                <rect x="204" y="143" width="62" height="6" rx="2" fill="#F59E0B"/>
+                                                <!-- Flight Electronics + Finned ESC Plate -->
+                                                <rect x="274" y="84" width="64" height="56" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+                                                <text x="306" y="109" text-anchor="middle" class="text-[9.5px] fill-[#111111] font-bold font-sans">H7 FC + GPS</text>
+                                                <text x="306" y="121" text-anchor="middle" class="text-[8.5px] fill-[#595959] font-sans">+ Pico thermal</text>
+                                                <rect x="276" y="143" width="60" height="6" rx="2" fill="#64748B"/>
+
+                                                <!-- Dovetail Quick-Lock Mount & Swappable Module -->
+                                                <rect x="228" y="160" width="84" height="8" rx="2" fill="#CBD5E1" stroke="#475569" stroke-width="1"/>
+                                                <rect x="218" y="172" width="104" height="36" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.4" stroke-dasharray="4,3"/>
+                                                <text x="270" y="193" text-anchor="middle" class="text-[9.5px] fill-[#111111] font-bold font-sans">Swappable Module (&le;250 g)</text>
+
+                                                <!-- Callout Labels -->
+                                                <text x="34" y="34" text-anchor="middle" class="text-[9px] fill-[#B45309] font-bold font-sans">Heated duct lip</text>
+                                                <line x1="34" y1="38" x2="34" y2="62" stroke="#D97706" stroke-width="1"/>
+                                                <text x="215" y="34" text-anchor="middle" class="text-[9px] fill-[#111111] font-semibold font-sans">Breather + desiccant</text>
+                                                <line x1="222" y1="38" x2="232" y2="60" stroke="#475569" stroke-width="1"/>
+                                                <text x="328" y="34" text-anchor="middle" class="text-[9px] fill-[#1D4ED8] font-bold font-sans">Sealed pod (IP65)</text>
+                                                <line x1="318" y1="38" x2="305" y2="67" stroke="#2563EB" stroke-width="1"/>
+                                                <text x="455" y="34" text-anchor="middle" class="text-[9px] fill-[#111111] font-semibold font-sans">10&Prime; Duct (1&ndash;2% tip gap)</text>
+                                                <line x1="455" y1="38" x2="455" y2="63" stroke="#475569" stroke-width="1"/>
+
+                                                <text x="148" y="142" text-anchor="middle" class="text-[8.5px] fill-[#1D4ED8] font-semibold font-sans">Breakaway joint</text>
+                                                <text x="455" y="156" text-anchor="middle" class="text-[8.5px] fill-[#595959] font-sans">Conformal-coated 3110 motor</text>
+                                                <text x="415" y="192" text-anchor="start" class="text-[8.5px] fill-[#111111] font-semibold font-sans">Dovetail rail + IP67 M12</text>
+                                                <line x1="312" y1="164" x2="412" y2="188" stroke="#475569" stroke-width="1"/>
+                                            </svg>
+                                        </div>
+                                        <div class="flex flex-wrap items-center justify-center gap-4 pt-2 border-t border-border/60 text-[10.5px] text-muted">
+                                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#F59E0B]"></span> Pulse/Continuous Heated Surfaces</span>
+                                            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#2563EB]"></span> IP65 Gasketed Pod Boundary</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-muted text-xs leading-relaxed">
+                                    <strong>Layout Insight:</strong> All sensitive avionics, GPS/antennas (housed beneath a radio-transparent ASA/PETG lid rather than carbon), and the 6S3P battery sit inside one gasketed pod, leaving only conformal-coated 3110 brushless motors and 10&Prime; ducts exposed.
+                                </p>
+                            </div>
+
+                            <!-- Schematic 2: X-Quad Top-Down Geometry -->
+                            <div class="bg-bg rounded-2xl border border-border p-5 shadow-sm flex flex-col justify-between">
+                                <div>
+                                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                        <h4 class="font-bold text-primary text-sm">X-Quad Airframe Planform (545 mm Diagonal)</h4>
+                                        <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-white border border-border text-muted">~680 &times; 680 mm Footprint</span>
+                                    </div>
+                                    <div class="bg-white rounded-xl border border-border p-3 mb-3 overflow-x-auto">
+                                        <div class="min-w-[440px]">
+                                            <svg viewBox="0 0 540 245" class="w-full h-auto overflow-visible" role="img" aria-label="Top view schematic of the 545 mm diagonal X-quad airframe showing four 296 mm outer diameter ducts clearing the 210 by 120 mm central sealed pod">
+                                                <!-- Motor-to-Motor Dimension Line -->
+                                                <line x1="175" y1="22" x2="365" y2="22" stroke="#94A3B8" stroke-width="1"/>
+                                                <line x1="175" y1="17" x2="175" y2="27" stroke="#94A3B8" stroke-width="1"/>
+                                                <line x1="365" y1="17" x2="365" y2="27" stroke="#94A3B8" stroke-width="1"/>
+                                                <text x="270" y="16" text-anchor="middle" class="text-[9.5px] fill-[#595959] font-semibold font-sans">385 mm between adjacent motor centers (545 mm diagonal)</text>
+
+                                                <!-- 4 Carbon Arms (20 mm tubes) -->
+                                                <line x1="175" y1="68" x2="245" y2="105" stroke="#64748B" stroke-width="4"/>
+                                                <line x1="365" y1="68" x2="295" y2="105" stroke="#64748B" stroke-width="4"/>
+                                                <line x1="175" y1="186" x2="245" y2="149" stroke="#64748B" stroke-width="4"/>
+                                                <line x1="365" y1="186" x2="295" y2="149" stroke="#64748B" stroke-width="4"/>
+
+                                                <!-- 4 Ducts (296 mm OD, 260 mm ID) -->
+                                                <!-- Top-Left -->
+                                                <circle cx="175" cy="68" r="44" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+                                                <circle cx="175" cy="68" r="38" fill="none" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="3,2"/>
+                                                <circle cx="175" cy="68" r="4" fill="#475569"/>
+                                                <text x="116" y="54" text-anchor="end" class="text-[8.5px] fill-[#111111] font-bold font-sans">10&Prime; Duct</text>
+                                                <text x="116" y="65" text-anchor="end" class="text-[8px] fill-[#595959] font-sans">260 mm ID</text>
+                                                <text x="116" y="76" text-anchor="end" class="text-[8px] fill-[#595959] font-sans">296 mm OD</text>
+
+                                                <!-- Top-Right -->
+                                                <circle cx="365" cy="68" r="44" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+                                                <circle cx="365" cy="68" r="38" fill="none" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="3,2"/>
+                                                <circle cx="365" cy="68" r="4" fill="#475569"/>
+
+                                                <!-- Bottom-Left -->
+                                                <circle cx="175" cy="186" r="44" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+                                                <circle cx="175" cy="186" r="38" fill="none" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="3,2"/>
+                                                <circle cx="175" cy="186" r="4" fill="#475569"/>
+
+                                                <!-- Bottom-Right -->
+                                                <circle cx="365" cy="186" r="44" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+                                                <circle cx="365" cy="186" r="38" fill="none" stroke="#2563EB" stroke-width="1.2" stroke-dasharray="3,2"/>
+                                                <circle cx="365" cy="186" r="4" fill="#475569"/>
+
+                                                <!-- Front Arrow -->
+                                                <text x="270" y="60" text-anchor="middle" class="text-[9px] fill-[#1D4ED8] font-bold font-sans">FRONT &uarr;</text>
+
+                                                <!-- Central Sealed Pod (210 x 120 mm) -->
+                                                <rect x="242" y="88" width="56" height="78" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+                                                <text x="270" y="124" text-anchor="middle" class="text-[9px] fill-[#111111] font-bold font-sans">Sealed Pod</text>
+                                                <text x="270" y="136" text-anchor="middle" class="text-[8px] fill-[#1D4ED8] font-semibold font-sans">210&times;120 mm</text>
+
+                                                <!-- Overall Width Note -->
+                                                <text x="424" y="182" text-anchor="start" class="text-[8.5px] fill-[#111111] font-semibold font-sans">~10 mm pod-to-duct</text>
+                                                <text x="424" y="193" text-anchor="start" class="text-[8.5px] fill-[#595959] font-sans">corner clearance</text>
+                                            </svg>
+                                        </div>
+                                        <div class="flex flex-wrap items-center justify-center gap-4 pt-2 border-t border-border/60 text-[10.5px] text-muted">
+                                            <span><strong>Dry Mass:</strong> 2,870 g</span>
+                                            <span>&bull;</span>
+                                            <span><strong>MTOW (&le;250 g module):</strong> 3,120 g</span>
+                                            <span>&bull;</span>
+                                            <span><strong>Hover Power:</strong> ~425&ndash;480 W (595 W max w/ heaters)</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-muted text-xs leading-relaxed">
+                                    <strong>Structural &amp; Crash Design:</strong> Four 20 mm carbon tubes attach via magnetic + M3 nylon shear-pin breakaway sockets with internal MR30 and 2-pin heater plugs, allowing impact release and tool-free arm replacement in under 5 minutes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- 3 Core Hardware Subsystems Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-accent block mb-1">01 &bull; Enclosure &amp; Thermal</span>
+                                <h4 class="font-bold text-primary text-sm mb-2">IP65 Pod &amp; Conduction Cooling</h4>
+                                <p class="text-muted text-xs leading-relaxed">
+                                    Printed in cold-tough <strong>ASA/PETG</strong> (no brittle PLA) with internal epoxy sealing, compressed silicone O-ring lid (4 captive thumb screws), breathable membrane vent + 5 g color-changing silica gel, a finned aluminum floor plate conducting ESC heat outside, and a removable winter battery foam sleeve.
+                                </p>
+                            </div>
+                            <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-accent block mb-1">02 &bull; Propulsion &amp; Ducts</span>
+                                <h4 class="font-bold text-primary text-sm mb-2">10&Prime; Ducts &amp; 6S3P 21700 Pack</h4>
+                                <p class="text-muted text-xs leading-relaxed">
+                                    Doubling rotor area over 7&Prime; props cuts hover power by ~30%. Four <strong>3110 motors</strong> spin 10&Prime; props inside 260 mm ID ducts (~25 mm inlet lip radius, ~90 mm height, &le;120 g each), powered by a 290 Wh <strong>6S3P 21700 Li-ion pack</strong> (~50% higher Wh/kg than LiPo) to deliver ~9.4 kg total thrust (3:1 margin).
+                                </p>
+                            </div>
+                            <div class="bg-bg rounded-2xl p-5 border border-border shadow-sm">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-accent block mb-1">03 &bull; Modular Payloads</span>
+                                <h4 class="font-bold text-primary text-sm mb-2">Dovetail Rail + IP67 M12 Port</h4>
+                                <p class="text-muted text-xs leading-relaxed">
+                                    Rear-loading dovetail rail with stainless spring latch + safety pin carries all mechanical loads while a slack 100&ndash;150 mm drip-loop pigtail connects to an <strong>IP67 M12 8-pin A-coded bulkhead</strong> (12 V/3 A, 5 V/2 A, PWM, UART). Supports 3 drone-powered demo modules: <strong>servo drop release</strong>, <strong>12 V spotlight</strong>, and <strong>BME280 weather logger</strong>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: Layered Ice Protection, Thermal Control & ArduPilot Lua Software -->
+                    <div id="awd-systems" class="mt-8 pt-8 border-t border-border scroll-mt-28">
+                        <strong class="text-primary block mb-4 text-lg">Layered Ice Protection, Thermal Control &amp; ArduPilot Lua Firmware</strong>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                            <!-- Layered Ice Protection -->
+                            <div class="bg-bg rounded-2xl p-6 border border-border shadow-sm">
+                                <h4 class="font-bold text-primary text-base mb-3">4-Layer De-Icing &amp; Failsafe Architecture</h4>
+                                <p class="text-muted text-xs leading-relaxed mb-4">
+                                    Because propeller icing can cut thrust by up to <strong>35%</strong> and close tight duct tip gaps, our system combines passive coatings with autonomous pulse de-icing (~15&ndash;25 W per duct) managed by a <strong>Raspberry Pi Pico (MicroPython)</strong> thermal controller with DS18B20 sensors and a 50&deg;C software / hardware thermal-fuse cap:
+                                </p>
+                                <ul class="space-y-2.5 text-muted text-xs leading-relaxed">
+                                    <li class="flex items-start">
+                                        <span class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[11px] font-bold mr-2.5 mt-0.5 flex-shrink-0">1</span>
+                                        <span><strong>Superhydrophobic Coating:</strong> Water-repellent spray on props and duct walls beads droplets off before freezing, cutting heater power demand.</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[11px] font-bold mr-2.5 mt-0.5 flex-shrink-0">2</span>
+                                        <span><strong>Motor-Baseline Ice Detection (<code class="bg-white px-1 py-0.5 rounded border border-border text-primary font-mono">ice_detect.lua</code>):</strong> Learns each motor&rsquo;s clean aerodynamic torque ratio <code class="bg-white px-1 py-0.5 rounded border border-border text-primary font-mono">k = I / RPM&sup2;</code> during the first 60 s of calm flight and triggers an ice alarm if <code class="bg-white px-1 py-0.5 rounded border border-border text-primary font-mono">k</code> exceeds baseline by &gt;15% for 10 s.</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[11px] font-bold mr-2.5 mt-0.5 flex-shrink-0">3</span>
+                                        <span><strong>Pulse-Heated Duct Lip &amp; Wall:</strong> Epoxied heater wire in the stationary duct inlet lip + continuous prop-plane band breaks ice bonds so airflow sheds ice cleanly.</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="w-5 h-5 rounded-full bg-accent/10 text-accent flex items-center justify-center text-[11px] font-bold mr-2.5 mt-0.5 flex-shrink-0">4</span>
+                                        <span><strong>Autonomous Failsafes:</strong> Automatic Return-to-Launch (RTL) if icing persists at max heat, battery temperature exceeds 55&deg;C, or thermal-board heartbeat is lost (plus heated carbon-fiber props via slip rings as an unfunded stretch goal).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Three-Computer Avionics & Firmware Stack -->
+                            <div class="bg-bg rounded-2xl p-6 border border-border shadow-sm flex flex-col justify-between">
+                                <div>
+                                    <h4 class="font-bold text-primary text-base mb-3">Distributed Avionics &amp; Control Software</h4>
+                                    <p class="text-muted text-xs leading-relaxed mb-4">
+                                        Three dedicated onboard processors separate flight-critical stability from thermal safety and payload logging, paired with FAA Remote ID broadcast and MAVLink ground telemetry:
+                                    </p>
+                                    <div class="space-y-3">
+                                        <div class="bg-white rounded-xl p-3.5 border border-border">
+                                            <div class="flex items-center justify-between mb-1">
+                                                <strong class="text-primary text-xs">H7 Flight Controller (ArduPilot + Lua)</strong>
+                                                <span class="text-[10px] font-semibold text-accent">Bidirectional DShot</span>
+                                            </div>
+                                            <p class="text-muted text-xs leading-relaxed">
+                                                Runs ESC RPM-driven harmonic notch filtering, capacity-based cold battery failsafes (20% RTL / 10% land), servo gripper waypoint drops, and custom Lua scripts (<code class="font-mono text-[11px]">ice_detect.lua</code>, <code class="font-mono text-[11px]">thermal_link.lua</code> blocking arming below 10&deg;C).
+                                            </p>
+                                        </div>
+                                        <div class="bg-white rounded-xl p-3.5 border border-border">
+                                            <div class="flex items-center justify-between mb-1">
+                                                <strong class="text-primary text-xs">Raspberry Pi Pico (MicroPython Thermal Controller)</strong>
+                                                <span class="text-[10px] font-semibold text-emerald-700">200 ms Telemetry + Watchdog</span>
+                                            </div>
+                                            <p class="text-muted text-xs leading-relaxed">
+                                                Reads 7 DS18B20 sensors (2 battery, 4 duct lips, 1 pod air) + external shaded temp/humidity sensor, drives PWM heater MOSFETs across 4 modes (Pre-Flight Warm-Up, Normal, Icing Risk, Ice Detected), and enforces hardware watchdog &amp; sensor-fault shutoffs.
+                                            </p>
+                                        </div>
+                                        <div class="bg-white rounded-xl p-3.5 border border-border">
+                                            <div class="flex items-center justify-between mb-1">
+                                                <strong class="text-primary text-xs">Weather Sensor-Pack Module (Arduino / MicroPython)</strong>
+                                                <span class="text-[10px] font-semibold text-muted">3.3 V UART + microSD</span>
+                                            </div>
+                                            <p class="text-muted text-xs leading-relaxed">
+                                                Logs BME280 temperature, humidity, and barometric pressure through a breathable vent membrane onto microSD and streams live weather packets to the flight controller.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 4: 13-Test Verification Plan & 14-Week Build Schedule -->
+                    <div id="awd-validation" class="mt-8 pt-8 border-t border-border scroll-mt-28">
+                        <strong class="text-primary block mb-3 text-lg">13-Test Verification Protocol &amp; 14-Week Capstone Schedule</strong>
+                        <p class="text-muted text-sm leading-relaxed mb-5">
+                            Because Gao et al. (2021) identified an absence of formal certification standards for small-UAV weather tolerance, our design brief defines a 13-test verification matrix executable with school lab equipment—starting with load-cell duct thrust tests to validate B2 against open-prop B1 before freezing CAD on January 22, 2027:
+                        </p>
+
+                        <!-- Verification Matrix Summary Table -->
+                        <div class="overflow-x-auto rounded-2xl border border-border shadow-sm mb-6">
+                            <table class="w-full text-left text-xs sm:text-sm text-muted">
+                                <thead class="bg-bg text-primary border-b border-border">
+                                    <tr>
+                                        <th class="px-5 py-3.5 font-bold">Verification Regime</th>
+                                        <th class="px-5 py-3.5 font-bold">Test Method</th>
+                                        <th class="px-5 py-3.5 font-bold">Pass Criterion</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-border bg-white">
+                                    <tr>
+                                        <td class="px-5 py-3.5 font-bold text-primary">Duct Thrust &amp; Side Wind</td>
+                                        <td class="px-5 py-3.5">Load-cell thrust/watt comparison (open vs. ducted) &amp; anemometer-calibrated fan array</td>
+                                        <td class="px-5 py-3.5 text-primary font-medium">Duct thrust gain exceeds added mass; holds position within <strong>1 m in 12 m/s</strong> wind</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-3.5 font-bold text-primary">Rain, Dust &amp; Condensation</td>
+                                        <td class="px-5 py-3.5">3-min omnidirectional hose spray, closed-box talc/flour shake, &amp; cold-to-warm room transition</td>
+                                        <td class="px-5 py-3.5 text-primary font-medium">Zero water (IP65), zero dust (IP6X), &amp; zero internal condensation after 30 min</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-3.5 font-bold text-primary">Cold Soak &amp; Summer Heat</td>
+                                        <td class="px-5 py-3.5">2 h freezer soak at <strong>&minus;18&deg;C</strong> (heaters active) &amp; <strong>35&deg;C</strong> hover without battery foam sleeve</td>
+                                        <td class="px-5 py-3.5 text-primary font-medium">&ge;20 min hover at &minus;18&deg;C (&ge;30 min calm w/ module); battery stays under <strong>55&deg;C</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-3.5 font-bold text-primary">Freezer Icing &amp; Lua Alert</td>
+                                        <td class="px-5 py-3.5">In-freezer rotor mist spray comparing unprotected vs. coated + pulse-heated duct</td>
+                                        <td class="px-5 py-3.5 text-primary font-medium">&lt;50% thrust loss vs. unprotected; <code class="font-mono text-xs">ice_detect.lua</code> alerts before hover loss</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="px-5 py-3.5 font-bold text-primary">2 m Drop, Swap &amp; Precision Drop</td>
+                                        <td class="px-5 py-3.5">2 m drops onto concrete, timed module swaps, &amp; 10 m altitude 200 g dummy payload release</td>
+                                        <td class="px-5 py-3.5 text-primary font-medium">Pod intact &amp; arm swapped <strong>&lt;5 min</strong>; module swap <strong>&lt;30 s</strong>; drop within <strong>2 m</strong></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- 5 Engineering Milestone Gates -->
+                        <div class="bg-bg rounded-2xl p-6 border border-border shadow-sm">
+                            <strong class="text-primary block mb-3 text-sm uppercase tracking-wider">14-Week Capstone Milestone Gates (Dec 2026 &ndash; Mar 2027)</strong>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+                                <div class="bg-white rounded-xl p-3.5 border border-border">
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-accent block">Gate 1 &bull; Dec 18, 2026</span>
+                                    <div class="text-xs font-bold text-primary mt-1">Core Parts Ordered</div>
+                                    <span class="text-[11px] text-muted">H7 FC, 3110 motors, 6S3P Li-ion &amp; thrust-stand rig</span>
+                                </div>
+                                <div class="bg-white rounded-xl p-3.5 border border-border">
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-accent block">Gate 2 &bull; Jan 22, 2027</span>
+                                    <div class="text-xs font-bold text-primary mt-1">Duct Design Frozen</div>
+                                    <span class="text-[11px] text-muted">SITL scripts + load-cell duct vs. open-prop tests</span>
+                                </div>
+                                <div class="bg-white rounded-xl p-3.5 border border-border">
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-accent block">Gate 3 &bull; Feb 8, 2027</span>
+                                    <div class="text-xs font-bold text-primary mt-1">First Field Hover</div>
+                                    <span class="text-[11px] text-muted">ASA/PETG pod &amp; ducts printed, wired &amp; bench-tested</span>
+                                </div>
+                                <div class="bg-white rounded-xl p-3.5 border border-border">
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-accent block">Gate 4 &bull; Mar 5, 2027</span>
+                                    <div class="text-xs font-bold text-primary mt-1">All 13 Tests Complete</div>
+                                    <span class="text-[11px] text-muted">AutoTune, failsafes, rain, wind, cold &amp; icing trials</span>
+                                </div>
+                                <div class="bg-white rounded-xl p-3.5 border border-border">
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 block">Gate 5 &bull; Mar 12, 2027</span>
+                                    <div class="text-xs font-bold text-primary mt-1">Final Defense Ready</div>
+                                    <span class="text-[11px] text-muted">UAV Log Viewer analysis &amp; EDD capstone presentation</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -2944,11 +3431,19 @@
                             </div>
                             <figcaption class="text-[11px] text-muted px-3 py-1.5 bg-bg border-t border-border">Age 6 &mdash; Backyard stargazing</figcaption>
                         </figure>
-                        <figure class="rounded-xl overflow-hidden border border-border shadow-sm group bg-bg flex flex-col">
-                            <div class="aspect-square overflow-hidden">
-                                <img src="Things-abt-me.png" alt="Childhood astronaut costume and early space exploration posters" class="zoomable-img w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                        <figure class="rounded-xl overflow-hidden border border-border shadow-sm bg-black flex flex-col">
+                            <div class="aspect-square overflow-hidden w-full">
+                                <iframe
+                                    class="w-full h-full"
+                                    src="https://www.youtube.com/embed/shYXzmiui3s"
+                                    title="Rocket to Mars as birthday wish!"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
                             </div>
-                            <figcaption class="text-[11px] text-muted px-3 py-1.5 bg-bg border-t border-border">Early space &amp; astronaut fascination</figcaption>
+                            <figcaption class="text-[11px] text-muted px-3 py-1.5 bg-bg border-t border-border">Rocket to Mars as birthday wish!</figcaption>
                         </figure>
                         <figure class="rounded-xl overflow-hidden border border-border shadow-sm group bg-bg flex flex-col">
                             <div class="aspect-square overflow-hidden">
@@ -3811,6 +4306,7 @@
             'ion-propulsion-study': 'research',
             'hydrogen-production-study': 'research',
             'independent-capstone': 'engineering',
+            'all-weather-drone': 'engineering',
             'destination-imagination': 'engineering',
             'ut-austin-research': 'labresearch',
             'nasa-moonshot': 'aerospace'
