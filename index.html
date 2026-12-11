@@ -289,7 +289,7 @@
         <section id="research" class="page-section hidden">
             <div class="mb-12">
                 <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-4">Independent Research</h2>
-                <p class="text-base md:text-lg text-muted max-w-4xl mb-8">Independent research projects advancing aerodynamic efficiency and deep-space propulsion</p>
+                <p class="text-base md:text-lg text-muted max-w-4xl mb-8">Exploring aerodynamic efficiency through CFD, wind-tunnel, and flight testing.</p>
 
                 <!-- Highlight Cards: 2-Card Grid -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1667,6 +1667,10 @@
                         </div>
                         <div class="mt-6 flex flex-wrap items-center justify-between gap-2">
                             <div class="flex flex-wrap gap-2">
+                                <button type="button" onclick="event.stopPropagation(); document.getElementById('di-video-demo').scrollIntoView({ behavior: 'smooth' });" class="inline-flex items-center gap-1.5 px-3 py-1 bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 text-xs font-semibold rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                    Watch Video Demo &darr;
+                                </button>
                                 <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-50 border border-amber-200 text-amber-700 text-xs font-semibold rounded-full">
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
                                     2x Global 1st Place
@@ -2603,6 +2607,31 @@
                         </div>
                     </div>
 
+                    <!-- Embedded Destination Imagination Story & Mechatronics Video -->
+                    <div id="di-video-demo" class="mb-12 p-5 md:p-6 bg-bg rounded-2xl border border-border shadow-sm scroll-mt-28">
+                        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                            <strong class="text-primary text-base md:text-lg">Video Showcase: Destination Imagination &mdash; Engineering Behind the Art</strong>
+                            <a href="https://youtu.be/UNspK_2-c8E" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-50 hover:bg-red-100 border border-red-200 text-red-700 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                <span>Watch on YouTube &#8599;</span>
+                            </a>
+                        </div>
+                        <p class="text-muted text-sm leading-relaxed mb-4">
+                            Highlights of our Destination Imagination builds, including the Arduino-controlled electromagnetic crane, pneumatic Thought-Tree pump, and calibrated precision beanbag launcher in action.
+                        </p>
+                        <div class="rounded-xl overflow-hidden border border-border shadow-sm bg-black aspect-video w-full">
+                            <iframe
+                                class="w-full h-full"
+                                src="https://www.youtube.com/embed/UNspK_2-c8E"
+                                title="Destination Imagination — Engineering Behind the Art"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+
                     <!-- Block 1: The Ascent of the Thought-Tree -->
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-12">
                         <div class="space-y-4">
@@ -3373,6 +3402,7 @@
         <section id="music" class="page-section hidden">
             <div class="mb-12">
                 <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-4">My Music Journey</h2>
+                <p class="text-base md:text-lg text-muted max-w-4xl">A decade at the keys: finding focus, expression, and purpose through classical music.</p>
             </div>
 
             <div class="bg-card rounded-[2rem] border border-border p-6 md:p-10 shadow-framer">
@@ -3874,7 +3904,7 @@
         <section id="honors" class="page-section hidden">
             <div class="mb-12">
                 <h2 class="text-4xl md:text-5xl font-bold tracking-tight text-primary mb-4">Awards &amp; Honors</h2>
-                <p class="text-base md:text-lg text-muted max-w-4xl">National, international, and state recognitions across aerospace research, engineering design, academics, and civic service.</p>
+                <p class="text-base md:text-lg text-muted">National, international, and state recognitions across aerospace research, engineering design, academics, and civic service.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
